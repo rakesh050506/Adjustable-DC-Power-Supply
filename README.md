@@ -68,12 +68,12 @@ Rakesh S
 
 1. Schematic
 
-"Schematic" (Screenshot%20(3).png)
+![Schematic](Screenshot%20(3).png)
 
 2. 2D PCB Layout
 
-"2D PCB" (Screenshot%20(1).png)
+![2D PCB](Screenshot%20(1).png)
 
 3. 3D PCB View
 
-"3D PCB" (Screenshot%20(2).png)
+![3D PCB](Screenshot%20(2).png)
